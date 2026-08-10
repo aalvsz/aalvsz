@@ -1,31 +1,35 @@
 # Ander Alvarez Sanz
 
-AI Engineer focused on computer vision, LLM systems, optimization, and on-device AI.
+AI systems engineer focused on verifiable LLM inference, computer-vision deployment, model compression, and agent reliability. I work as an AI Engineer at Multiverse Computing, turning research ideas into measured, reproducible systems for real hardware.
 
-I build practical AI systems: model implementations from first principles, inference tooling, computer vision libraries, and iOS prototypes that bring AI closer to real users and devices.
+## Selected work
 
-## Featured Work
+- **[Vision BuildKit](https://github.com/aalvsz/vision-buildkit)** — provider-neutral tooling for building, validating, and packaging computer-vision models. Its evidence records distinguish verified deployments from failed or incomplete backend gates across ONNX Runtime, OpenVINO, TensorRT, and Axelera.
+- **[Fused Memory](https://github.com/aalvsz/fused-memory)** — scoped multi-signal retrieval for long-term agents, evaluated through 61,600 paired retrieval cases with reproducible benchmark artifacts.
+- **[ProvenanceGuard](https://github.com/aalvsz/provenanceguard)** — source-aware factuality verification for MCP-based LLM agents, published on [arXiv](https://arxiv.org/abs/2606.18037).
+- **[DSpark Speed Lab](https://github.com/aalvsz/dspark-speed-lab)** — exactness-first speculative-decoding research with frozen baselines, offline replay, matched runtime gates, and reproducible experiment protocols.
+- **[LibreYOLO](https://github.com/LibreYOLO/libreyolo)** — open-source object-detection library; I contributed the [merged Core ML export implementation](https://github.com/LibreYOLO/libreyolo/pull/172).
+- **[Agent Knowledge Vault](https://github.com/aalvsz/agent-knowledge-vault)** — local-first, redacted knowledge capture for Codex CLI and Claude Code sessions.
 
-- [LibreYOLO](https://github.com/aalvsz/libreyolo): MIT-licensed computer vision library for YOLO-style object detection workflows.
-- [Llama 3 From Scratch](https://github.com/aalvsz/llama-3-from-scratch): documented Python implementation of the Llama 3 transformer architecture.
-- [Offline Simultaneous Translation](https://github.com/aalvsz/iOS-offline-simultaneous-translation): offline Spanish-English translation prototype using Whisper.cpp, NLLB, and text-to-speech.
-- [FitPulse](https://github.com/aalvsz/iOS-workout-health-app): iOS fitness tracking app with HealthKit integration and an on-device AI coach.
-- [Neural Pruning](https://github.com/aalvsz/neural-pruning): research project exploring pruning techniques for model compression.
-- [Surrogate Framework](https://github.com/aalvsz/surrogate-framework): reduced order modeling framework for predictive modeling and engineering workflows.
+## Publications
 
-## Focus Areas
+- **[ProvenanceGuard: Source-Aware Factuality Verification for MCP-Based LLM Agents](https://arxiv.org/abs/2606.18037)**, 2026.
+- **[Scaling Laws for Energy Efficiency of Local LLMs](https://arxiv.org/abs/2512.16531)**, 2025.
 
-- Computer vision and object detection
-- LLM architectures, inference, and optimization
-- On-device AI with Swift, Core ML, and HealthKit
-- Model compression, pruning, and quantization
-- Design of experiments, surrogate modeling, and optimization workflows
+## Focus
 
-## Stack
+- LLM inference, speculative decoding, and agent systems
+- Computer-vision deployment and hardware-aware validation
+- Model compression, quantization, and on-device AI
+- Reproducible benchmarks and evidence-gated engineering
 
-Python, PyTorch, Swift, C++, Jupyter, Core ML, Whisper.cpp, NLLB, llama.cpp, HTML/CSS/JavaScript
+## Tools
 
-## Contact
+Python, PyTorch, Swift, C++, ONNX Runtime, OpenVINO, TensorRT, Core ML, llama.cpp, and ML experiment tooling.
 
-- GitHub: [@aalvsz](https://github.com/aalvsz)
-- Role: AI Engineer @ Multiverse Computing
+## Contact and research
+
+- [LinkedIn](https://www.linkedin.com/in/alvarezander)
+- [Google Scholar](https://scholar.google.com/scholar?q=author%3A%22Ander+Alvarez%22)
+- [arXiv author search](https://arxiv.org/search/?query=%22Ander+Alvarez%22&searchtype=author&abstracts=show&order=-announced_date_first&size=50)
+- [ander.alvarez@multiversecomputing.com](mailto:ander.alvarez@multiversecomputing.com)
