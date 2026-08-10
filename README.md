@@ -4,14 +4,14 @@ AI systems engineer focused on verifiable LLM inference, computer-vision deploym
 
 ## Selected work
 
-- **[Vision BuildKit](https://github.com/aalvsz/vision-buildkit)** — provider-neutral tooling for building, validating, and packaging computer-vision models. Its evidence records distinguish verified deployments from failed or incomplete backend gates across ONNX Runtime, OpenVINO, TensorRT, and Axelera.
-- **[Fused Memory](https://github.com/aalvsz/fused-memory-harness)** — scoped multi-signal retrieval for long-term agents, evaluated through 61,600 paired retrieval cases with reproducible benchmark artifacts.
+- **[Vision BuildKit](https://github.com/aalvsz/vision-buildkit)** *(in progress)* — currently developing provider-neutral tooling for building, validating, and packaging computer-vision models. Its evidence records distinguish verified deployments from failed or incomplete backend gates across ONNX Runtime, OpenVINO, TensorRT, and Axelera.
+- **[Fused Memory](https://github.com/aalvsz/fused-memory-harness)** *(in progress)* — currently developing scoped multi-signal retrieval for long-term agents, evaluated through 61,600 paired retrieval cases with reproducible benchmark artifacts.
+- **[DSpark Speed Lab](https://github.com/aalvsz/dspark-speed-lab)** *(in progress; most recent project)* — currently improving DSpark inference speed through exactness-first speculative-decoding research with frozen baselines, offline replay, matched runtime gates, and reproducible experiment protocols.
 - **[ProvenanceGuard](https://github.com/aalvsz/provenanceguard)** — source-aware factuality verification for MCP-based LLM agents, published on [arXiv](https://arxiv.org/abs/2606.18037).
 - **[LibreYOLO](https://github.com/LibreYOLO/libreyolo)** — open-source object-detection library; I contributed the [merged Core ML export implementation](https://github.com/LibreYOLO/libreyolo/pull/172).
-- **[Agent Knowledge Vault](https://github.com/aalvsz/agent-knowledge-vault)** — local-first, redacted knowledge capture for Codex CLI and Claude Code sessions.
+- **[Agent Knowledge Vault](https://github.com/aalvsz/agent-knowledge-vault)** — local-first, redacted knowledge capture for preserving Codex CLI and Claude Code session knowledge in Obsidian.
 - **[TurboQuant CPU](https://github.com/aalvsz/turboquant-cpu)** — CPU-focused TurboQuant implementation work with modified `llama.cpp` builds and reproducible benchmark artifacts for x86-64 Linux and Apple silicon.
 - **iOS calorie and exercise tracker** *(in development)* — currently designing a native iOS app for calorie intake and exercise tracking.
-- **[DSpark Speed Lab](https://github.com/aalvsz/dspark-speed-lab)** *(current and most recent project)* — currently improving DSpark inference speed through exactness-first speculative-decoding research with frozen baselines, offline replay, matched runtime gates, and reproducible experiment protocols.
 
 ## Publications
 
