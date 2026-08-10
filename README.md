@@ -5,7 +5,7 @@ AI systems engineer focused on verifiable LLM inference, computer-vision deploym
 ## Selected work
 
 - **[Vision BuildKit](https://github.com/aalvsz/vision-buildkit)** — provider-neutral tooling for building, validating, and packaging computer-vision models. Its evidence records distinguish verified deployments from failed or incomplete backend gates across ONNX Runtime, OpenVINO, TensorRT, and Axelera.
-- **[Fused Memory](https://github.com/aalvsz/fused-memory)** — scoped multi-signal retrieval for long-term agents, evaluated through 61,600 paired retrieval cases with reproducible benchmark artifacts.
+- **[Fused Memory](https://github.com/aalvsz/fused-memory-harness)** — scoped multi-signal retrieval for long-term agents, evaluated through 61,600 paired retrieval cases with reproducible benchmark artifacts.
 - **[ProvenanceGuard](https://github.com/aalvsz/provenanceguard)** — source-aware factuality verification for MCP-based LLM agents, published on [arXiv](https://arxiv.org/abs/2606.18037).
 - **[DSpark Speed Lab](https://github.com/aalvsz/dspark-speed-lab)** — exactness-first speculative-decoding research with frozen baselines, offline replay, matched runtime gates, and reproducible experiment protocols.
 - **[LibreYOLO](https://github.com/LibreYOLO/libreyolo)** — open-source object-detection library; I contributed the [merged Core ML export implementation](https://github.com/LibreYOLO/libreyolo/pull/172).
