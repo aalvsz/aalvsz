@@ -5,6 +5,7 @@ AI systems engineer focused on verifiable LLM inference, computer-vision deploym
 ## Completed work
 
 - **[ProvenanceGuard](https://github.com/aalvsz/provenanceguard)** — source-aware factuality verification for MCP-based LLM agents, published on [arXiv](https://arxiv.org/abs/2606.18037).
+- **[Scaling Laws for Energy Efficiency of Local LLMs](https://github.com/aalvsz/local-llm-energy-scaling)** — paper artifact for CPU-only local LLM and VLM energy-efficiency research, published on [arXiv](https://arxiv.org/abs/2512.16531).
 - **[LibreYOLO](https://github.com/LibreYOLO/libreyolo)** — open-source object-detection library; I contributed the [merged Core ML export implementation](https://github.com/LibreYOLO/libreyolo/pull/172).
 - **[Agent Knowledge Vault](https://github.com/aalvsz/agent-knowledge-vault)** — local-first, redacted knowledge capture for preserving Codex CLI and Claude Code session knowledge in Obsidian.
 - **[TurboQuant CPU](https://github.com/aalvsz/turboquant-cpu)** — CPU-focused TurboQuant implementation work with modified `llama.cpp` builds and reproducible benchmark artifacts for x86-64 Linux and Apple silicon.
